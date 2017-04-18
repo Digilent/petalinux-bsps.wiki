@@ -18,7 +18,7 @@ This page provides a quick start guide for using the Arty-Z7 Petalinux BSP. It c
 
     `$ git clone https://github.com/Digilent/petalinux-bsps.git`
 
-In the petalinux-bsps folder, you will see two folders:
+    In the petalinux-bsps folder, you will see two folders:
 
     * projects: holds the PetaLinux BSP projects in source format. each sub-folder
       represents a project design and you can run petalinux-xxx commands
@@ -26,10 +26,7 @@ In the petalinux-bsps folder, you will see two folders:
     * releases: holds all the PetaLinux BSPs in .bsp format that were generated from the 
       projects in the projects folder. To use the .bsp file, please refer to Method 2.
 
-**Important Note**: You must run "petalinux-config" before building the project. The reason
-for this is because git does not revision control empty folders. Currently the zynq_fsbl_bsp
-Makefile does not work property (not triggering rebuild) if the bsp lib (ps7_cortexa9_0/lib)
-directory is missing.
+      **Important Note: You must run "petalinux-config" before building the project. The reason for this is because git does not revision control empty folders. Currently the zynq_fsbl_bsp Makefile does not work property (not triggering rebuild) if the bsp lib (ps7_cortexa9_0/lib) directory is missing.**
 
 * Method 2: Download the bsp file from https://github.com/Digilent/petalinux-bsps and use it to 
 create a new Petalinux project:
@@ -60,8 +57,7 @@ There are a couple methods to test the pre-built images provided in the BSP.
         interface at 115200 Baud.
 
         For more detailed information, please refer to the "Using petalinux-boot
-        Command with Prebuilt Images" section of the [PetaLinux Reference Guide (ug1144)]
-        (https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug1144-petalinux-tools-reference-guide.pdf).
+        Command with Prebuilt Images" section of the [PetaLinux Reference Guide (ug1144)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug1144-petalinux-tools-reference-guide.pdf).
 
 
 * Boot system with microSD card:
@@ -155,8 +151,7 @@ There are couple methods to test the images.
     on Hardware with SD Card" section of the [PetaLinux Reference Guide (ug1144)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug1144-petalinux-tools-reference-guide.pdf).
 
 # Known issues
-1. HDMI:
-  * Screen does not wake up from screen saver (console blank). Currently we
+1. HDMI: Screen does not wake up from screen saver (console blank). Currently we
   have disabled the console blank by default for FrameBuffer console. This is
   handled by user app **console-blank**.
 2. U-Boot compilation warning due to <XYZ> redefined: These warnings are harmless
@@ -168,7 +163,6 @@ current configuration.
 In order to fetch the remote repo again or fetch the update. You must run 
 he following command manually:
 
-`$ petalinux-build -c <COMPONENT> -x mrproper`
+   `$ petalinux-build -c <COMPONENT> -x mrproper`
 
-This will remove the existing remote of the specified COMPONENT, where COMPOENT
-can be either "kernel" or "u-boot".
+   This will remove the existing remote of the specified COMPONENT, where COMPONENT can be either "kernel" or "u-boot".
