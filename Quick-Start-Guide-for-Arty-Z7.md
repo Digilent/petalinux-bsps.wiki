@@ -4,7 +4,7 @@ This page provides a quick start guide for using the Arty-Z7 Petalinux BSP. It c
 * Building the Default PetaLinux project
 * Testing the built images
 
-**Note: This guide offers a quick procedure for testing and building the default Petalinux project provided by Digilent. It is recommended that you also read Xilinx's [Petalinux Reference Guide (ug1144)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug1144-petalinux-tools-reference-guide.pdf) to learn more about what you can do next to build on the default project**
+**Note: This guide offers a quick procedure for testing and building the default Petalinux BSP project provided by Digilent. It is recommended that you also read Xilinx's [Petalinux Reference Guide (ug1144)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug1144-petalinux-tools-reference-guide.pdf) to learn about all the ways the Petalinux tools can be used to further build upon the default project**
 
 
 ##  Prerequisites
